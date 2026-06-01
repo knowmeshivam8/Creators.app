@@ -1,0 +1,18 @@
+# Root .gitignore for CreatorOS project
+
+# Python backend ignores
+creatoros-backend/venv/
+creatoros-backend/.env
+creatoros-backend/__pycache__/
+creatoros-backend/**/*.pyc
+creatoros-backend/.pytest_cache/
+
+# React Native / Expo ignores
+creatoros-app/node_modules/
+creatoros-app/.expo/
+creatoros-app/web-build/
+creatoros-app/dist/
+
+# OS specific ignores
+.DS_Store
+Thumbs.db
